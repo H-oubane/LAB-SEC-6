@@ -170,6 +170,8 @@ Génération du rapport final :
 echo "Fin d'analyse : $(date)" >> analyse_info.txt
 echo "Score de sécurité : 100/100 (critique)" >> analyse_info.txt
 ```
+<img width="1600" height="488" alt="image" src="https://github.com/user-attachments/assets/0b75132c-737b-4c55-9150-c684c7763eb4" />
+
 ### Task 8 - Rendu final
 Fichiers produits dans ~/apk_analysis/2026-04-26/ :
 
@@ -180,6 +182,7 @@ Fichiers produits dans ~/apk_analysis/2026-04-26/ :
 | analyse_info.txt | Métadonnées de l'analyse |
 | rapport_final.md | Rapport d'audit complet |
 
+<img width="1317" height="413" alt="image" src="https://github.com/user-attachments/assets/d87e9154-b5db-49dc-89bd-71d590c4d994" />
 
 ## Architecture du lab
 
@@ -196,10 +199,6 @@ Fichiers produits dans ~/apk_analysis/2026-04-26/ :
 | sha256sum InsecureBankv2.apk | Vérifier le hash de l'APK |
 | cat analyse_info.txt | Afficher les informations d'analyse |
 | rm -f ~/.local/lib/python3.7/site-packages/mobsf/db.sqlite3 | Réinitialiser la base de données MobSF |
-## Retour à un état propre
-Restaurer le snapshot LAB_READY_ADB_OK dans VirtualBox
-
-Réinstaller MobSF si nécessaire
 
 ## Notes importantes
 Le score de sécurité 100/100 dans MobSF indique une application très vulnérable
